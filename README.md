@@ -1,7 +1,18 @@
-# Hi, I'm NotKyaru 👾
+# 🧸 NotKyaru
 
 **Computer Engineer · Game Developer · Digital Artist**  
-Building souls-like combat systems, horror experiences, and backend services from Santiago, Chile 🇨🇱
+*Crafting dark folklore, porcelain nightmares, and systems that bleed — Santiago, Chile 🇨🇱*
+
+> *“The doll does not blink. It only watches.”*
+
+---
+
+## 🤎 What Haunts Me
+
+- 🧸 **Ball-jointed dolls** — the uncanny valley as an art form; porcelain, resin, and the feeling something is staring back
+- 🕯️ **Old tales & dark folklore** — fairy tales before they were sanitized, myths with teeth, the kind of stories that warned you not to go into the woods
+- 🌑 **Horror & atmosphere** — dread over jump scares, silence over noise, wrong geometry, things that should not move
+- ⚔️ **Souls-like combat** — punishment, rhythm, and the beauty of a well-timed parry
 
 ---
 
@@ -18,17 +29,17 @@ Building souls-like combat systems, horror experiences, and backend services fro
 
 ---
 
-## 🎮 What I'm Working On
+## 🌙 Currently Building
 
-- ⚔️ Souls-like combat prototype in **Unreal Engine 5** — parry, deflect, guard-break systems
-- 👻 Horror game vertical slice with atmosphere-driven design
-- 🔧 Game backend microservice (leaderboard + player stats) with **Spring Boot + Docker**
+- 🧸 **[Unnamed Horror Project]** — UE5 atmospheric horror game rooted in old folklore and doll imagery
+- ⚔️ **Combat prototype** — souls-like parry/deflect/guard-break system in Unreal Engine 5
+- 🔧 **Game backend service** — player stats, leaderboards, Spring Boot + Docker
 
 ---
 
 ## 📌 Featured Projects
 
-> *Pinned repositories below — each one has a full README with GIFs and build instructions.*
+> *Pinned repositories below — each with a full README, screenshots, and build instructions.*
 
 ---
 
@@ -41,10 +52,10 @@ Building souls-like combat systems, horror experiences, and backend services fro
 
 ---
 
-## 📫 Contact
+## 💫 Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-NotKyaru-181717?style=flat&logo=github)](https://github.com/NotKyaru)
 
 ---
 
-<p align="center"><i>"Ship it, then improve it."</i></p>
+<p align="center"><sub>🧸 <i>Somewhere between a fairytale and a nightmare.</i> 🧸</sub></p>
