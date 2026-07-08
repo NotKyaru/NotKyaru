@@ -39,16 +39,8 @@
 
 ##  Featured Projects
 
-> *Pinned repositories below — each with a full README, screenshots, and build instructions.*
+> *[WIP] Pinned repositories below — each with a full README, screenshots, and build instructions.*
 
----
-
-##  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NotKyaru&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotKyaru&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
 
 ---
 
