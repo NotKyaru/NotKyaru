@@ -1,7 +1,7 @@
-# NotKyaru
+# Not "Kyaru"
 
 **Computer Engineer · Game Developer · Digital Artist**  
-*Crafting dark folklore, porcelain nightmares, and systems that bleed — Santiago, Chile 🇨🇱*
+*Crafting dark folklore, porcelain nightmares, and systems that bleed*
 
 > *“The doll does not blink. It only watches.”*
 
