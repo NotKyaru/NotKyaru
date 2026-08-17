@@ -9,10 +9,10 @@
 
 ## What Haunts Me
 
--  **Ball-jointed dolls** — the uncanny valley as an art form; porcelain, resin, and the feeling something is staring back
--  **Old tales & dark folklore** — fairy tales before they were sanitized, myths with teeth, the kind of stories that warned you not to go into the woods
--  **Horror & atmosphere** — dread over jump scares, silence over noise, wrong geometry, things that should not move
--  **Souls-like combat** — punishment, rhythm, and the beauty of a well-timed parry
+-  **Ball-jointed dolls** — the uncanny valley as an art form; porcelain, resin, and the feeling something is staring back.
+-  **Old tales & dark folklore** — fairy tales before they were sanitized, myths with teeth, the kind of stories that warned you not to go into the woods.
+-  **Horror & atmosphere** — dread over jump scares, silence over noise, wrong geometry, things that should not move.
+-  **Souls-like combat** — punishment, rhythm, and the beauty of a well-timed parry.
 
 ---
 
@@ -31,15 +31,14 @@
 
 ##  Currently Building
 
--  **[Unnamed Horror Project]** — UE5 atmospheric horror game rooted in old folklore and doll imagery
--  **Combat prototype** — souls-like parry/deflect/guard-break system in Unreal Engine 5
--  **Game backend service** — player stats, leaderboards, Spring Boot + Docker
+-  **[Dev_CrimsonHollow]** — UE5 atmospheric horror game rooted in old folklore and doll imagery
+-  **[UE5_sanitySystem]** — UE5 Horror sanity system built around losing one self
 
 ---
 
 ##  Featured Projects
 
-> *[WIP] Pinned repositories below — each with a full README, screenshots, and build instructions.*
+> *[WIP] .*
 
 
 ---
