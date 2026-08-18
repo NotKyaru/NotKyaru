@@ -19,7 +19,7 @@
 ## 🛠 Tech Stack
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine%205-0E1128?style=flat&logo=unrealengine&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -31,7 +31,7 @@
 
 ##  Currently Building
 
--  **[Dev_CrimsonHollow]** — UE5 atmospheric horror game rooted in old folklore and doll imagery
+-  **[Dev_CrimsonHollow]** — Godot atmospheric horror game rooted in old folklore and doll imagery
 -  **[UE5_sanitySystem]** — UE5 Horror sanity system built around losing one self
 
 ---
