@@ -16,6 +16,7 @@ ball-jointed dolls · old fairy tales · slow horror · souls-likes
 - **Crimson Hollow**: folklore horror in UE5. Still locked in the attic.
 
 ### ✦ still on the workbench
+- a doll that only moves when you're not looking
 - a stalker AI that remembers where you hid
 - horror post-process shaders
 
