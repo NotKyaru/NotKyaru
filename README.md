@@ -1,52 +1,30 @@
 # Not "Kyaru"
 
-**Computer Engineer · Game Developer · Digital Artist**  
-*Crafting dark folklore, porcelain nightmares, and systems that bleed*
+> *The doll does not blink. It only watches.*
 
-> *“The doll does not blink. It only watches.”*
-
----
-
-## What Haunts Me
-
--  **Ball-jointed dolls** — the uncanny valley as an art form; porcelain, resin, and the feeling something is staring back.
--  **Old tales & dark folklore** — fairy tales before they were sanitized, myths with teeth, the kind of stories that warned you not to go into the woods.
--  **Horror & atmosphere** — dread over jump scares, silence over noise, wrong geometry, things that should not move.
--  **Souls-like combat** — punishment, rhythm, and the beauty of a well-timed parry.
-
----
-
-## 🛠 Tech Stack
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat&logo=oracle&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-##  Currently Building
-
--  **[Dev_CrimsonHollow]** — Godot atmospheric horror game rooted in old folklore and doll imagery
--  **[UE5_sanitySystem]** — UE5 Horror sanity system built around losing one self
-
----
-
-##  Featured Projects
-
-> *[WIP] .*
+<!-- TODO(you): intro line, in your own words -->
 
 
----
+### ✦ things I'm into (allegedly normal)
+ball-jointed dolls · old fairy tales · slow horror · souls-likes
 
-##  Contact
+### ✦ things I've stitched together
+- **[UE5-SanitySystem](https://github.com/NotKyaru/UE5-SanitySystem)**: makes your character slowly stop trusting their own eyes. Modular, component-based, mildly cruel.
+- **[PNG-Trigger-Puppet](https://github.com/NotKyaru/PNG-Trigger-Puppet)**: your keys and mouse pull the strings.
+- **[MgcNoPwr](https://github.com/NotKyaru/MgcNoPwr)**: a game jam game. It got finished, which is the scariest part.
+- **Crimson Hollow**: folklore horror in UE5. Still locked in the attic.
 
-[![GitHub](https://img.shields.io/badge/GitHub-NotKyaru-181717?style=flat&logo=github)](https://github.com/NotKyaru)
+### ✦ still on the workbench
+- a stalker AI that remembers where you hid
+- horror post-process shaders
 
----
+`UE5` `C++` `Blueprints` `TypeScript`
 
-<p align="center"><sub> <i>Somewhere between a fairytale and a nightmare.</i> </sub></p>
+<details>
+<summary>✦ homework <sub>(university projects)</sub></summary>
+
+[ferreteria-ms-usuarios](https://github.com/NotKyaru/ferreteria-ms-usuarios) · [conecta-cultura](https://github.com/NotKyaru/conecta-cultura-backend) · [Alba_Lab-CORPALIV](https://github.com/NotKyaru/Alba_Lab-CORPALIV) · [SFdA_AV-Events](https://github.com/NotKyaru/SFdA_AV-Events) · [Soundwave-Store](https://github.com/NotKyaru/Soundwave-Store) · [TiendaMascotas](https://github.com/NotKyaru/TiendaMascotas)
+
+</details>
+
+<p align="center"><sub><i>Somewhere between a fairytale and a nightmare.</i></sub></p>
